@@ -1,0 +1,10 @@
+diff --git a/internal/jstokenizer/utf8runeparser.go b/internal/jstokenizer/utf8runeparser.go
+index 111cacb..8f174f3 100644
+--- a/internal/jstokenizer/utf8runeparser.go
++++ b/internal/jstokenizer/utf8runeparser.go
+@@ -27 +27,5 @@ func (p utf8RuneParser) Parse(pi *parse.Input) (match string, ok bool, err error
+ }
++
++func (p utf8RuneParser) Match(in *parse.Input) (ok bool, err error) {
++	return parse.Match(p, in)
++}

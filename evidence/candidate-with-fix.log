@@ -1,0 +1,53 @@
+Attempt: control
+go version go1.27.5 linux/amd64
+5bc5111deadb68a6095ed704442d01c32b778a602c60df70307fc00a4dd4847a  go.mod
+8113cf720de72793fe95758a511e1cabb8dd501cda1baecbf1cb65d878dcff06  go.sum
+go test ./internal/jstokenizer (Commitkin Go suite)
+go version go1.27.5 linux/amd64
+github.com/a-h/parse /tmp/commitkin-go-target
+github.com/a-h/templ/internal/jstokenizer /work/internal/jstokenizer
+github.com/a-h/parse v0.0.0-20250122154542-74294addb73e => /tmp/commitkin-go-target
+3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee  /inputs/change.zip
+bfb856c0062f1c8e7c5ca85cb82a6aff5738f7185506edde8a3fb35e4bc5f565  /tmp/commitkin-go-target/types.go
+8113cf720de72793fe95758a511e1cabb8dd501cda1baecbf1cb65d878dcff06  go.sum
+d4d2412624e725bb7f1ee8c75f2c23641aff07d63c854818d9af369140ca5687  internal/jstokenizer/commentreader.go
+54169c8aa37870b74dfda03706fc639992a99f27c0e954ad28ce45313289729a  internal/jstokenizer/jstokenizer.go
+75a42a2420bed17d18bfa02c8c7fc61f7427683868559aaf566fd0b3bc095551  internal/jstokenizer/lexer.go
+97c842a18df73c3d4c9dc383cf475120b980e96afa8618aadba51cb5e61cda4a  internal/jstokenizer/slashclassifier.go
+5750d1ddb9a0d983c281b1b1868be123080d3250c7f595a6e7eb9edfe68327c4  internal/jstokenizer/slashclassifier_test.go
+cba8681ca1bfe2964f35ed8e77a0a85a1ee47f1d13e16ccdc176bc5a6f5744c3  internal/jstokenizer/utf8runeparser.go
+COMMITKIN_PACKAGE {"artifact":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","dependencies":"62a69c6247276bcd356eed58f95dc6240143edf414b65a4847dddf1aeb0deace","installed":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","selected_version":"v0.0.0-20250122154542-74294addb73e"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":31,"Failures":null}
+suite exit 0
+github.com/a-h/templ
+github.com/a-h/parse v0.0.0-20250122154542-74294addb73e => /tmp/commitkin-go-target
+github.com/andybalholm/brotli v1.2.7
+github.com/cenkalti/backoff/v4 v4.3.0
+github.com/cli/browser v1.3.0
+github.com/davecgh/go-spew v1.1.1
+github.com/fatih/color v1.19.0
+github.com/fsnotify/fsnotify v1.10.1
+github.com/google/go-cmp v0.7.0
+github.com/mattn/go-colorable v0.1.15
+github.com/mattn/go-isatty v0.0.24
+github.com/natefinch/atomic v1.0.1
+github.com/pmezard/go-difflib v1.0.0
+github.com/rs/cors v1.11.1
+github.com/stretchr/objx v0.5.2
+github.com/stretchr/testify v1.10.0
+github.com/xyproto/randomstring v1.0.5
+github.com/yuin/goldmark v1.4.13
+golang.org/x/crypto v0.57.0
+golang.org/x/mod v0.41.0
+golang.org/x/net v0.59.0
+golang.org/x/sync v0.23.0
+golang.org/x/sys v0.48.0
+golang.org/x/telemetry v0.0.0-20260924152758-ed294f943157
+golang.org/x/term v0.46.0
+golang.org/x/text v0.42.0
+golang.org/x/tools v0.51.0
+gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405
+gopkg.in/yaml.v3 v3.0.1
+go build ./internal/jstokenizer
+build exit 0

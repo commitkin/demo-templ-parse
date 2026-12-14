@@ -1,0 +1,7 @@
+# github.com/a-h/templ/internal/jstokenizer [github.com/a-h/templ/internal/jstokenizer.test]
+internal/jstokenizer/commentreader_test.go:94:50: cannot use tt.input (variable of type string) as []byte value in argument to parse.NewInput
+internal/jstokenizer/commentreader_test.go:110:23: cannot use "/* a */ --> b" (untyped string constant) as []byte value in argument to parse.NewInput
+internal/jstokenizer/jstokenizer_test.go:459:25: cannot use tt.input (variable of type string) as []byte value in argument to parse.NewInput
+internal/jstokenizer/jstokenizer_test.go:546:25: cannot use tt.input (variable of type string) as []byte value in argument to parse.NewInput
+FAIL	github.com/a-h/templ/internal/jstokenizer [build failed]
+FAIL

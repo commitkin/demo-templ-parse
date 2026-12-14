@@ -1,0 +1,67 @@
+Production Commitkin App (2043789) · downstream compiler regression
+Check https://github.com/commitkin/demo-parse/pull/1/checks?check_run_id=151637520054
+Workflow https://github.com/commitkin/demo-templ-parse/actions/runs/49285083326
+Execution 01a27480-841f-7028-a566-03afe8ad5849
+Base           f9eb3256f208b78b56a750f1f783ffc6182899b1 = a-h/parse f9176c93f20ce7b84a67f7da80f44aed17406c92
+Head           680d9d69f8fa0ff818dc8c4ddc68e25c0101db95 = a-h/parse db2689052003533b5bbc7a7d45d7ee2ad845edd0
+Proposed merge eb343cc37d6c427142b4ce00cbac1b003af8d5fc (same tree as head)
+Consumer       6315dd5cd32aa9102bd238c9b51cf68a5f410cb1 = a-h/templ ed4e7663123ae9169ff5b378b055a99012ba5f5a tokenizer
+Image golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+Command go test ./internal/jstokenizer
+Only slashclassifier_test.go runs. The other two test files pass strings to NewInput on a []byte baseline.
+The original go.mod requirement remains the version label. The replacement directory supplies the ZIP contents.
+Workflow excerpts below retain timestamps. Attempt labels added. GitHub job prefixes removed.
+
+BASE
+2026-12-14T12:22:25.2963730Z go version go1.27.5 linux/amd64
+2026-12-14T12:22:25.3087908Z github.com/a-h/parse /tmp/commitkin-go-target
+2026-12-14T12:22:25.3088499Z github.com/a-h/templ/internal/jstokenizer /work/internal/jstokenizer
+2026-12-14T12:22:25.3117809Z github.com/a-h/parse v0.0.0-20250122154542-74294addb73e => /tmp/commitkin-go-target
+2026-12-14T12:22:25.3118642Z 5ccf80b3875b4c5e2f06515b51b77120c05ebfb6d32e4b7b84a0393fe10df4b0  /inputs/change.zip
+2026-12-14T12:22:25.3119326Z ad9fd653b32798d9186c8eb15b0062baaef8d4d12e3b5fc68e9279247354ea21  /tmp/commitkin-go-target/types.go
+2026-12-14T12:22:25.3120022Z 8113cf720de72793fe95758a511e1cabb8dd501cda1baecbf1cb65d878dcff06  go.sum
+2026-12-14T12:22:25.3120709Z d4d2412624e725bb7f1ee8c75f2c23641aff07d63c854818d9af369140ca5687  internal/jstokenizer/commentreader.go
+2026-12-14T12:22:25.3121333Z 54169c8aa37870b74dfda03706fc639992a99f27c0e954ad28ce45313289729a  internal/jstokenizer/jstokenizer.go
+2026-12-14T12:22:25.3122772Z 75a42a2420bed17d18bfa02c8c7fc61f7427683868559aaf566fd0b3bc095551  internal/jstokenizer/lexer.go
+2026-12-14T12:22:25.3123613Z 97c842a18df73c3d4c9dc383cf475120b980e96afa8618aadba51cb5e61cda4a  internal/jstokenizer/slashclassifier.go
+2026-12-14T12:22:25.3124241Z 5750d1ddb9a0d983c281b1b1868be123080d3250c7f595a6e7eb9edfe68327c4  internal/jstokenizer/slashclassifier_test.go
+2026-12-14T12:22:25.3125015Z 3e5fe20d94a727b47be0e2c949621d8928b282cdb8e70960bcb4e64b21b620b4  internal/jstokenizer/utf8runeparser.go
+2026-12-14T12:22:25.7138405Z COMMITKIN_PACKAGE {"artifact":"5ccf80b3875b4c5e2f06515b51b77120c05ebfb6d32e4b7b84a0393fe10df4b0","dependencies":"62a69c6247276bcd356eed58f95dc6240143edf414b65a4847dddf1aeb0deace","installed":"5ccf80b3875b4c5e2f06515b51b77120c05ebfb6d32e4b7b84a0393fe10df4b0","selected_version":"v0.0.0-20250122154542-74294addb73e"}
+2026-12-14T12:22:25.7139934Z COMMITKIN_TEST_START
+2026-12-14T12:22:27.1619845Z COMMITKIN_RESULTS {"Passed":31,"Failures":null}
+
+CANDIDATE
+2026-12-14T12:22:27.8154219Z go version go1.27.5 linux/amd64
+2026-12-14T12:22:27.8277640Z github.com/a-h/parse /tmp/commitkin-go-target
+2026-12-14T12:22:27.8278331Z github.com/a-h/templ/internal/jstokenizer /work/internal/jstokenizer
+2026-12-14T12:22:27.8302966Z github.com/a-h/parse v0.0.0-20250122154542-74294addb73e => /tmp/commitkin-go-target
+2026-12-14T12:22:27.8312817Z 3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee  /inputs/change.zip
+2026-12-14T12:22:27.8313691Z bfb856c0062f1c8e7c5ca85cb82a6aff5738f7185506edde8a3fb35e4bc5f565  /tmp/commitkin-go-target/types.go
+2026-12-14T12:22:27.8314483Z 8113cf720de72793fe95758a511e1cabb8dd501cda1baecbf1cb65d878dcff06  go.sum
+2026-12-14T12:22:27.8315234Z d4d2412624e725bb7f1ee8c75f2c23641aff07d63c854818d9af369140ca5687  internal/jstokenizer/commentreader.go
+2026-12-14T12:22:27.8315998Z 54169c8aa37870b74dfda03706fc639992a99f27c0e954ad28ce45313289729a  internal/jstokenizer/jstokenizer.go
+2026-12-14T12:22:27.8316963Z 75a42a2420bed17d18bfa02c8c7fc61f7427683868559aaf566fd0b3bc095551  internal/jstokenizer/lexer.go
+2026-12-14T12:22:27.8318072Z 97c842a18df73c3d4c9dc383cf475120b980e96afa8618aadba51cb5e61cda4a  internal/jstokenizer/slashclassifier.go
+2026-12-14T12:22:27.8318946Z 5750d1ddb9a0d983c281b1b1868be123080d3250c7f595a6e7eb9edfe68327c4  internal/jstokenizer/slashclassifier_test.go
+2026-12-14T12:22:27.8319828Z 3e5fe20d94a727b47be0e2c949621d8928b282cdb8e70960bcb4e64b21b620b4  internal/jstokenizer/utf8runeparser.go
+2026-12-14T12:22:28.2398718Z COMMITKIN_PACKAGE {"artifact":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","dependencies":"62a69c6247276bcd356eed58f95dc6240143edf414b65a4847dddf1aeb0deace","installed":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","selected_version":"v0.0.0-20250122154542-74294addb73e"}
+2026-12-14T12:22:28.2400433Z COMMITKIN_TEST_START
+2026-12-14T12:22:29.6850990Z COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/a-h/templ/internal/jstokenizer · internal/jstokenizer/commentreader.go:76:75: cannot convert utf8RuneParser{…} (value of struct type utf8RuneParser) to type parse.Parser[string]: utf8RuneParser does not implement parse.Parser[string] (missing method Match) | internal/jstokenizer/lexer.go:290:45: cannot use utf8RuneParser{…} (value of struct type utf8RuneParser) as parse.Parser[string] value in variable declaration: utf8RuneParser does not implement parse.Parser[string] (missing method Match) | internal/jstokenizer/lexer.go:301:35: cannot use utf8RuneParser{…} (value of struct type utf8RuneParser) as parse.Parser[string] value in variable declaration: utf8RuneParser does not implement parse.Parser[string] (missing method Match)"]}
+
+RETRY
+2026-12-14T12:22:30.1191877Z go version go1.27.5 linux/amd64
+2026-12-14T12:22:30.1317420Z github.com/a-h/parse /tmp/commitkin-go-target
+2026-12-14T12:22:30.1318127Z github.com/a-h/templ/internal/jstokenizer /work/internal/jstokenizer
+2026-12-14T12:22:30.1341322Z github.com/a-h/parse v0.0.0-20250122154542-74294addb73e => /tmp/commitkin-go-target
+2026-12-14T12:22:30.1350501Z 3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee  /inputs/change.zip
+2026-12-14T12:22:30.1351742Z bfb856c0062f1c8e7c5ca85cb82a6aff5738f7185506edde8a3fb35e4bc5f565  /tmp/commitkin-go-target/types.go
+2026-12-14T12:22:30.1352592Z 8113cf720de72793fe95758a511e1cabb8dd501cda1baecbf1cb65d878dcff06  go.sum
+2026-12-14T12:22:30.1353444Z d4d2412624e725bb7f1ee8c75f2c23641aff07d63c854818d9af369140ca5687  internal/jstokenizer/commentreader.go
+2026-12-14T12:22:30.1354422Z 54169c8aa37870b74dfda03706fc639992a99f27c0e954ad28ce45313289729a  internal/jstokenizer/jstokenizer.go
+2026-12-14T12:22:30.1355256Z 75a42a2420bed17d18bfa02c8c7fc61f7427683868559aaf566fd0b3bc095551  internal/jstokenizer/lexer.go
+2026-12-14T12:22:30.1356113Z 97c842a18df73c3d4c9dc383cf475120b980e96afa8618aadba51cb5e61cda4a  internal/jstokenizer/slashclassifier.go
+2026-12-14T12:22:30.1357187Z 5750d1ddb9a0d983c281b1b1868be123080d3250c7f595a6e7eb9edfe68327c4  internal/jstokenizer/slashclassifier_test.go
+2026-12-14T12:22:30.1357996Z 3e5fe20d94a727b47be0e2c949621d8928b282cdb8e70960bcb4e64b21b620b4  internal/jstokenizer/utf8runeparser.go
+2026-12-14T12:22:30.5432711Z COMMITKIN_PACKAGE {"artifact":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","dependencies":"62a69c6247276bcd356eed58f95dc6240143edf414b65a4847dddf1aeb0deace","installed":"3bd1e7c670e183e81329ba09258aadfe0ff8a2857c51cb985603f06535f367ee","selected_version":"v0.0.0-20250122154542-74294addb73e"}
+2026-12-14T12:22:30.5434441Z COMMITKIN_TEST_START
+2026-12-14T12:22:31.9639668Z COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/a-h/templ/internal/jstokenizer · internal/jstokenizer/commentreader.go:76:75: cannot convert utf8RuneParser{…} (value of struct type utf8RuneParser) to type parse.Parser[string]: utf8RuneParser does not implement parse.Parser[string] (missing method Match) | internal/jstokenizer/lexer.go:290:45: cannot use utf8RuneParser{…} (value of struct type utf8RuneParser) as parse.Parser[string] value in variable declaration: utf8RuneParser does not implement parse.Parser[string] (missing method Match) | internal/jstokenizer/lexer.go:301:35: cannot use utf8RuneParser{…} (value of struct type utf8RuneParser) as parse.Parser[string] value in variable declaration: utf8RuneParser does not implement parse.Parser[string] (missing method Match)"]}
